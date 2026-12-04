@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projet Final ECE</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #eaf1ff, #f4f4f4);
+            color: #222;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            padding: 45px 30px;
+            background: white;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            color: #1455a0;
+            margin-bottom: 15px;
+            font-size: 32px;
+        }
+
+        .intro {
+            color: #666;
+            font-size: 17px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        section {
+            margin: 25px 0;
+            padding: 20px;
+            background: #f5f8ff;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #1455a0;
+            margin-bottom: 12px;
+        }
+
+        section p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .project-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 14px 28px;
+            background: #1455a0;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .project-btn:hover {
+            background: #0d3d75;
+            transform: translateY(-3px);
+        }
+
+        footer {
+            margin-top: 30px;
+            color: #888;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 25px;
+            }
+
+            .container {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>Bienvenue sur notre projet final !</h1>
+
+        <p class="intro">
+            Site déployé avec Git, Linux et Docker.
+            Découvrez notre projet et notre application web.
+        </p>
+
+        <section>
+            <h2>À propos du projet</h2>
+
+            <p>
+                Ce projet présente le déploiement d'un site web
+                avec Git, Linux et Docker.
+            </p>
+        </section>
+
+        <section>
+            <h2>Notre application</h2>
+
+            <p>
+                Organisez vos tâches quotidiennes,
+                ajoutez des deadlines et suivez votre progression
+                avec notre application To-Do List.
+            </p>
+
+            <a href="/todo-list/" class="project-btn">
+                Accéder à To-Do List →
+            </a>
+        </section>
+
+        <footer>
+            Projet Final - ECE Paris
+        </footer>
+
+    </main>
+
+</body>
+</html>
